@@ -21,4 +21,14 @@ export const experience: Experience[] = [
     href: "https://forklaunch.com",
     logo: "/experience/forklaunch.svg",
   },
+  {
+    company: "University of Chicago, Khomtchouk & Grossman Labs",
+    role: "Research Software Engineer",
+    type: "Part-time",
+    location: "Chicago, IL / Remote",
+    start: "Oct 2025",
+    end: "Jan 2026",
+    href: "https://www.uchicago.edu",
+    logo: "/experience/uchicago.svg",
+  },
 ];
