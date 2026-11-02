@@ -167,7 +167,7 @@ function ExperienceSection() {
             href={job.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-4 px-2 py-4 transition-all duration-200 hover:bg-black/[0.02] dark:hover:bg-white/[0.03]"
+            className="flex items-start gap-4 px-2 py-4 transition-all duration-200 hover:bg-black/[0.02] dark:hover:bg-white/[0.03]"
           >
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-black p-1.5">
               <Image src={job.logo} alt={`${job.company} logo`} width={36} height={22} className="h-auto w-9" />
@@ -175,6 +175,11 @@ function ExperienceSection() {
             <span className="min-w-0 flex-1">
               <span className="block font-medium text-neutral-900 dark:text-neutral-100">{job.company}</span>
               <span className="block text-sm text-neutral-600 dark:text-neutral-400">{job.role}</span>
+              {job.summary ? (
+                <span className="mt-1 block text-sm leading-6 text-neutral-500 dark:text-neutral-500">
+                  {job.summary}
+                </span>
+              ) : null}
             </span>
             <span className="shrink-0 text-right text-sm text-neutral-500 dark:text-neutral-500">
               <span className="block">
