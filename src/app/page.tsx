@@ -79,8 +79,8 @@ function Intro() {
   return (
     <section>
       <p className="max-w-3xl text-base leading-7 text-neutral-700 dark:text-neutral-300 sm:text-lg sm:leading-8">
-        I study computer science and statistics at the University of Chicago,
-        and I&apos;m a software engineer on the infrastructure &amp; platform team at{" "}
+        I study computer science and philosophy at the University of Chicago,
+        and I&apos;m a founding software engineer intern on the infrastructure &amp; platform team at{" "}
         <a
           href="https://forklaunch.com"
           target="_blank"
@@ -89,8 +89,8 @@ function Intro() {
         >
           ForkLaunch
         </a>
-        . I build systems that stay correct when things fail: exactly-once execution, retrieval
-        that can be measured, ingest that survives overload.
+        . I build systems that stay correct when things fail: exactly-once execution, ingest that
+        survives overload, and benchmarks that check whether an AI agent actually finished.
       </p>
     </section>
   );

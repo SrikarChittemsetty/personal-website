@@ -31,7 +31,7 @@
   <text x="950" y="484" fill="#68645D" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="800">121</text>
 
   <rect x="150" y="536" width="900" height="56" rx="16" fill="#FFFFFF" stroke="#E3E1DC" stroke-width="2"/>
-  <text x="182" y="571" fill="#68645D" font-family="Inter, Arial, sans-serif" font-size="19">4,949 tasks/s peak &#183; p50 crash-to-recovery 20 ms &#183; 114 tests</text>
+  <text x="182" y="571" fill="#68645D" font-family="Inter, Arial, sans-serif" font-size="19">7,345 tasks/s peak in Go &#183; p50 crash-to-recovery 20 ms &#183; 116 tests</text>
 
   <text x="150" y="645" fill="#111111" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="800">Hapax</text>
   <text x="150" y="681" fill="#68645D" font-family="Inter, Arial, sans-serif" font-size="24">Exactly-once task execution for AI agents</text>

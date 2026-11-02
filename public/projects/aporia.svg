@@ -33,7 +33,7 @@
   <text x="649" y="500" fill="#68645D" font-family="Inter, Arial, sans-serif" font-size="18">Spinoza &#183; Ethics</text>
 
   <rect x="150" y="540" width="900" height="56" rx="16" fill="#FFFFFF" stroke="#E3E1DC" stroke-width="2"/>
-  <text x="182" y="575" fill="#68645D" font-family="Inter, Arial, sans-serif" font-size="19">HNSW overtakes brute force at scale &#183; 1M vectors benchmarked &#183; 48 tests</text>
+  <text x="182" y="575" fill="#68645D" font-family="Inter, Arial, sans-serif" font-size="19">HNSW overtakes brute force at scale &#183; 1M vectors benchmarked &#183; 20 of 21 held-out queries</text>
 
   <text x="150" y="645" fill="#111111" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="800">Aporia</text>
   <text x="150" y="681" fill="#68645D" font-family="Inter, Arial, sans-serif" font-size="24">Search philosophy by argument, not keyword</text>

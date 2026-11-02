@@ -13,7 +13,7 @@ export type Experience = {
 export const experience: Experience[] = [
   {
     company: "ForkLaunch",
-    role: "Software Engineer, Infrastructure & Platform",
+    role: "Founding Software Engineer Intern, Infrastructure & Platform",
     type: "Internship",
     location: "San Francisco, CA",
     start: "Jun 2026",
