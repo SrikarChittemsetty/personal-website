@@ -80,7 +80,7 @@ function Intro() {
     <section>
       <p className="max-w-3xl text-base leading-7 text-neutral-700 dark:text-neutral-300 sm:text-lg sm:leading-8">
         I study computer science and philosophy at the University of Chicago,
-        and I&apos;m a founding software engineer intern on the infrastructure &amp; platform team at{" "}
+        and I work on infrastructure at{" "}
         <a
           href="https://forklaunch.com"
           target="_blank"
@@ -89,7 +89,7 @@ function Intro() {
         >
           ForkLaunch
         </a>
-        . I build systems that stay correct when things fail: exactly-once execution, ingest that
+        , part-time now after interning there full-time this summer. I build systems that stay correct when things fail: exactly-once execution, ingest that
         survives overload, and benchmarks that check whether an AI agent actually finished.
       </p>
     </section>
@@ -169,19 +169,39 @@ function ExperienceSection() {
             rel="noopener noreferrer"
             className="flex items-start gap-4 px-2 py-4 transition-all duration-200 hover:bg-black/[0.02] dark:hover:bg-white/[0.03]"
           >
-            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-black p-1.5">
+            <span
+              className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg p-1.5"
+              style={{ backgroundColor: job.logoBg ?? "#000" }}
+            >
               <Image src={job.logo} alt={`${job.company} logo`} width={36} height={22} className="h-auto w-9" />
             </span>
             <span className="min-w-0 flex-1">
               <span className="block font-medium text-neutral-900 dark:text-neutral-100">{job.company}</span>
               <span className="block text-sm text-neutral-600 dark:text-neutral-400">{job.role}</span>
+              <span className="block text-xs text-neutral-500 dark:text-neutral-500 sm:hidden">
+                {job.start} – {job.end}
+                {job.type ? ` · ${job.type}` : null}
+                {` · ${job.location}`}
+              </span>
+              {job.earlierRoles?.map((earlier) => (
+                <span
+                  key={`${earlier.role}-${earlier.start}`}
+                  className="block text-sm text-neutral-500 dark:text-neutral-500"
+                >
+                  {earlier.role}
+                  <span className="whitespace-nowrap text-neutral-400 dark:text-neutral-600">
+                    {" · "}
+                    {earlier.start} – {earlier.end}
+                  </span>
+                </span>
+              ))}
               {job.summary ? (
                 <span className="mt-1 block text-sm leading-6 text-neutral-500 dark:text-neutral-500">
                   {job.summary}
                 </span>
               ) : null}
             </span>
-            <span className="shrink-0 text-right text-sm text-neutral-500 dark:text-neutral-500">
+            <span className="hidden shrink-0 text-right text-sm text-neutral-500 dark:text-neutral-500 sm:block">
               <span className="block">
                 {job.start} – {job.end}
               </span>

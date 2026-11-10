@@ -10,18 +10,31 @@ export type Experience = {
   end: string;
   href: string;
   logo: string;
+  /** Tile color behind the logo; defaults to black. */
+  logoBg?: string;
+  /** Earlier roles at the same company, newest first; shown under the current role. */
+  earlierRoles?: { role: string; type?: Experience["type"]; location: string; start: string; end: string }[];
 };
 
 export const experience: Experience[] = [
   {
     company: "ForkLaunch",
-    role: "Founding Software Engineer Intern, Infrastructure & Platform",
-    type: "Internship",
-    location: "San Francisco, CA",
+    role: "Member of Technical Staff, Intern",
+    type: "Part-time",
+    location: "Remote",
     summary:
-      "Owned observability and alerting in production. Merged 51 pull requests and 43,000 lines in the first three months, from the alerting pipeline and a Rust CLI to the monitoring dashboard.",
-    start: "Jun 2026",
+      "Owned two platform modules end to end: observability, from the alerting pipeline and a Rust CLI to the monitoring dashboard, and ecommerce, from catalog through checkout with Stripe and PayPal. Merged 51 pull requests and 43,000 lines in the first three months, and kept shipping part-time through the school year.",
+    start: "Sep 2026",
     end: "Present",
+    earlierRoles: [
+      {
+        role: "Software Engineer Intern, San Francisco",
+        type: "Internship",
+        location: "San Francisco, CA",
+        start: "Jun 2026",
+        end: "Sep 2026",
+      },
+    ],
     href: "https://forklaunch.com",
     logo: "/experience/forklaunch.svg",
   },
@@ -36,5 +49,6 @@ export const experience: Experience[] = [
     end: "Jan 2026",
     href: "https://www.uchicago.edu",
     logo: "/experience/uchicago.svg",
+    logoBg: "#800000",
   },
 ];
