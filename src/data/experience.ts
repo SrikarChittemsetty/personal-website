@@ -18,19 +18,30 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
+    company: "Zipline",
+    role: "Incoming Software Engineer, Maps & Routing",
+    type: "Internship",
+    location: "San Francisco Bay Area",
+    start: "Jan 2027",
+    end: "May 2027",
+    href: "https://www.zipline.com",
+    logo: "/experience/zipline.svg",
+    logoBg: "#5B3DF5",
+  },
+  {
     company: "ForkLaunch",
-    role: "Member of Technical Staff, Intern",
-    type: "Part-time",
-    location: "Remote",
+    role: "Member of Technical Staff",
+    type: "Internship",
+    location: "San Francisco Bay Area (Remote)",
     summary:
       "Owned two platform modules end to end: observability, from the alerting pipeline and a Rust CLI to the monitoring dashboard, and ecommerce, from catalog through checkout with Stripe and PayPal. Merged 51 pull requests and 43,000 lines in the first three months, and kept shipping part-time through the school year.",
     start: "Sep 2026",
     end: "Present",
     earlierRoles: [
       {
-        role: "Software Engineer Intern, San Francisco",
+        role: "Software Engineer, Infrastructure & Platform",
         type: "Internship",
-        location: "San Francisco, CA",
+        location: "San Francisco Bay Area",
         start: "Jun 2026",
         end: "Sep 2026",
       },
@@ -40,9 +51,9 @@ export const experience: Experience[] = [
   },
   {
     company: "University of Chicago, Khomtchouk & Grossman Labs",
-    role: "Research Software Engineer",
-    type: "Part-time",
-    location: "Chicago, IL / Remote",
+    role: "Research Software Engineering Intern",
+    type: "Internship",
+    location: "Chicago, IL (Remote)",
     summary:
       "Automated the lab's batch data pipeline in R as jobs on a shared Slurm cluster, caught silent data corruption from mismatched field IDs between upstream sources, and ported the pipeline to NIH's All of Us biobank, validating 9 datasets across 500k+ records.",
     start: "Oct 2025",
