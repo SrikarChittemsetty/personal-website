@@ -62,13 +62,10 @@ const spotConfigs: SpotConfig[] = [
   {
     id: "study",
     name: "Study",
-    ...(SECTIONS_LIVE.activity ? { href: "/activity" } : {}),
     icon: BookOpen,
     iconClassName: "h-5 w-5 sm:h-7 sm:w-7",
     livesThere: "Daily work journal: a quick note on what I did, read, learned, or finished.",
-    action: SECTIONS_LIVE.activity
-      ? "Open the activity journal."
-      : "The study opens once the journal is worth reading.",
+    action: "The study opens once the journal is worth reading.",
     zone: "left-[68%] top-[39%] h-[24%] w-[18%]",
   },
   {

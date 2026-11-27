@@ -7,7 +7,6 @@
  * by turning one off.
  */
 export const SECTIONS_LIVE = {
-  activity: true,
   projects: true,
   /** Curated favorites at `/shelf`. Off to keep the site to work and updates. */
   shelf: false,

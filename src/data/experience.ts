@@ -26,7 +26,7 @@ export const experience: Experience[] = [
     end: "May 2027",
     href: "https://www.zipline.com",
     logo: "/experience/zipline.svg",
-    logoBg: "#5B3DF5",
+    logoBg: "#643AED",
   },
   {
     company: "ForkLaunch",
