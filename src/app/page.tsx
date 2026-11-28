@@ -125,23 +125,27 @@ function ExperienceSection() {
                 {job.type ? ` · ${job.type}` : null}
                 {` · ${job.location}`}
               </span>
-              {job.earlierRoles?.map((earlier) => (
-                <span
-                  key={`${earlier.role}-${earlier.start}`}
-                  className="block text-sm text-neutral-500 dark:text-neutral-500"
-                >
-                  {earlier.role}
-                  <span className="whitespace-nowrap text-neutral-400 dark:text-neutral-600">
-                    {" · "}
-                    {earlier.start} – {earlier.end}
-                  </span>
-                </span>
-              ))}
               {job.summary ? (
                 <span className="mt-1 block text-sm leading-6 text-neutral-500 dark:text-neutral-500">
                   {job.summary}
                 </span>
               ) : null}
+              {job.earlierRoles?.map((earlier) => (
+                <span key={`${earlier.role}-${earlier.start}`} className="mt-3 block">
+                  <span className="block text-sm text-neutral-600 dark:text-neutral-400">
+                    {earlier.role}
+                    <span className="whitespace-nowrap text-neutral-400 dark:text-neutral-600">
+                      {" · "}
+                      {earlier.start} – {earlier.end}
+                    </span>
+                  </span>
+                  {earlier.summary ? (
+                    <span className="mt-1 block text-sm leading-6 text-neutral-500 dark:text-neutral-500">
+                      {earlier.summary}
+                    </span>
+                  ) : null}
+                </span>
+              ))}
             </span>
             <span className="hidden shrink-0 text-right text-sm text-neutral-500 dark:text-neutral-500 sm:block">
               <span className="block">
