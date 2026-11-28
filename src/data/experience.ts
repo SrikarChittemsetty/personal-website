@@ -19,9 +19,11 @@ export type Experience = {
 export const experience: Experience[] = [
   {
     company: "Zipline",
-    role: "Incoming Software Engineer, Maps & Routing",
+    role: "Software Engineer, Flight Software (Maps & Routing)",
     type: "Internship",
-    location: "San Francisco Bay Area (On-site)",
+    location: "San Francisco Bay Area",
+    summary:
+      "Incoming Spring 2027. Joining the Maps & Routing team behind the path planning service that generates the routes for Zipline's 140M+ autonomous miles.",
     start: "Nov 2026",
     end: "Present",
     href: "https://www.zipline.com",
@@ -32,16 +34,16 @@ export const experience: Experience[] = [
     company: "ForkLaunch",
     role: "Member of Technical Staff",
     type: "Internship",
-    location: "San Francisco Bay Area (Remote)",
+    location: "San Francisco Bay Area",
     summary:
-      "Owned two platform modules end to end: observability, from the alerting pipeline and a Rust CLI to the monitoring dashboard, and ecommerce, from catalog through checkout with Stripe and PayPal. Merged 51 pull requests and 43,000 lines in the first three months, and kept shipping part-time through the school year.",
+      "Leading the technical work for ForkLaunch's SOC 2 security audit and building the AI settings system I designed, now improving the AI-powered code report card. Over the summer, built ForkLaunch's production monitoring from scratch and owned it end to end, built the online store module (catalog, cart, checkout, payments), designed how AI agents manage an app's settings, and fixed production crashes.",
     start: "Sep 2026",
     end: "Present",
     earlierRoles: [
       {
         role: "Software Engineer, Infrastructure & Platform",
         type: "Internship",
-        location: "San Francisco Bay Area (On-site)",
+        location: "San Francisco Bay Area",
         start: "Jun 2026",
         end: "Sep 2026",
       },
@@ -51,11 +53,10 @@ export const experience: Experience[] = [
   },
   {
     company: "University of Chicago",
-    role: "Research Software Engineering Intern",
+    role: "Research Software Engineer",
     type: "Internship",
-    location: "Chicago, IL (Remote)",
-    summary:
-      "Automated the lab's batch data pipeline in R as jobs on a shared Slurm cluster, caught silent data corruption from mismatched field IDs between upstream sources, and ported the pipeline to NIH's All of Us biobank, validating 9 datasets across 500k+ records.",
+    location: "Chicago, IL",
+    summary: "Built and validated a large-scale data pipeline across 500k+ records.",
     start: "Oct 2025",
     end: "Jan 2026",
     href: "https://www.uchicago.edu",
