@@ -55,7 +55,7 @@ export function getPosts(): PostMeta[] {
       };
     })
     .filter((p) => !p.draft)
-    .map(({ draft: _draft, ...p }) => p)
+    .map((p) => ({ slug: p.slug, title: p.title, date: p.date, summary: p.summary }))
     .sort((a, b) => b.date.localeCompare(a.date));
 }
 
