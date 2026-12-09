@@ -7,12 +7,15 @@ import { experience } from "@/data/experience";
 import { openSourceContributions } from "@/data/open-source";
 import ThemeToggle from "@/components/theme-toggle";
 import { SECTIONS_LIVE } from "@/lib/feature-flags";
+import { getPosts } from "@/lib/writing";
 
 const featuredProjects = projects.filter((project) => project.featured);
 const mergedOpenSourceContributions = openSourceContributions.filter((c) => c.status === "Merged");
 
 const navLinks = [
   { label: "Projects", href: "/projects", live: SECTIONS_LIVE.projects },
+  // Shows up automatically once content/writing has a published (non-draft) post.
+  { label: "Writing", href: "/writing", live: getPosts().length > 0 },
   { label: "Reading", href: "/shelf", live: SECTIONS_LIVE.shelf },
   { label: "Mind Map", href: "/house", live: SECTIONS_LIVE.house },
 ].filter((link) => link.live);
