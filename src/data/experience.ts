@@ -22,8 +22,7 @@ export const experience: Experience[] = [
     role: "Software Engineer, Flight Software (Maps & Routing)",
     type: "Internship",
     location: "San Francisco Bay Area",
-    summary:
-      "Incoming Spring 2027. Joining the Maps & Routing team behind the path planning service that generates the routes for Zipline's 140M+ autonomous miles.",
+    summary: "Starting January 2027. Routes for autonomous drones.",
     start: "Nov 2026",
     end: "Present",
     href: "https://www.zipline.com",
@@ -35,8 +34,7 @@ export const experience: Experience[] = [
     role: "Member of Technical Staff",
     type: "Internship",
     location: "San Francisco Bay Area",
-    summary:
-      "Leading the technical work for ForkLaunch's SOC 2 security audit and building the AI settings system I designed. Now improving the AI-powered code report card, making its scores more consistent, faster, more accurate and cheaper to run.",
+    summary: "SOC 2, AI settings, and the code report card.",
     start: "Sep 2026",
     end: "Present",
     earlierRoles: [
@@ -46,8 +44,7 @@ export const experience: Experience[] = [
         location: "San Francisco Bay Area",
         start: "Jun 2026",
         end: "Sep 2026",
-        summary:
-          "Built ForkLaunch's production monitoring from scratch and owned it end to end: problem tracking, alert rules, ranking problems by severity, email and Slack notifications, live logs, a command-line tool, and the dashboard. Also built the online store module (catalog, cart, checkout, payments), designed how AI agents manage an app's settings, and fixed production crashes.",
+        summary: "Built the monitoring and the online store module.",
       },
     ],
     href: "https://forklaunch.com",
@@ -58,7 +55,7 @@ export const experience: Experience[] = [
     role: "Research Software Engineer",
     type: "Internship",
     location: "Chicago, IL",
-    summary: "Built and validated a large-scale data pipeline across 500k+ records.",
+    summary: "Data pipeline across 500k+ records.",
     start: "Oct 2025",
     end: "Jan 2026",
     href: "https://www.uchicago.edu",

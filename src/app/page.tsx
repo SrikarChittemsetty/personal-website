@@ -80,8 +80,7 @@ function Intro() {
   return (
     <section>
       <p className="max-w-3xl text-base leading-7 text-neutral-700 dark:text-neutral-300 sm:text-lg sm:leading-8">
-        I study computer science and philosophy at the University of Chicago,
-        and I work on infrastructure at{" "}
+        I study CS and philosophy at UChicago and work on infrastructure at{" "}
         <a
           href="https://forklaunch.com"
           target="_blank"
@@ -90,8 +89,7 @@ function Intro() {
         >
           ForkLaunch
         </a>
-        , part-time now after interning there full-time this summer. I build systems that stay correct when things fail: exactly-once execution, ingest that
-        survives overload, and benchmarks that check whether an AI agent actually finished.
+        . Heading to Zipline in January. I like building things that keep working when stuff breaks.
       </p>
     </section>
   );
@@ -201,9 +199,6 @@ function ProjectList() {
               <p className="shrink-0 text-sm text-neutral-500 dark:text-neutral-500">{project.year}</p>
             </div>
             <p className="mt-1 text-sm leading-6 text-neutral-600 dark:text-neutral-400">{project.description}</p>
-            <p className="mt-2 text-xs uppercase tracking-wide text-neutral-500 dark:text-neutral-500">
-              {project.tags.slice(0, 4).join(" / ")}
-            </p>
           </a>
         ))}
       </div>
@@ -218,12 +213,7 @@ function OpenSourcePreview() {
 
   return (
     <section className="space-y-4">
-      <div className="space-y-1">
-        <SectionLabel>Open Source</SectionLabel>
-        <p className="text-sm leading-6 text-neutral-600 dark:text-neutral-400">
-          Merged pull requests to Kubernetes, OpenTelemetry, and Microsoft projects.
-        </p>
-      </div>
+      <SectionLabel>Open Source</SectionLabel>
       <div className="divide-y divide-neutral-200 border-y border-neutral-200 dark:divide-neutral-800 dark:border-neutral-800">
         {mergedOpenSourceContributions.map((contribution) => (
           <a
@@ -248,29 +238,8 @@ function OpenSourcePreview() {
 
 function Footer() {
   return (
-    <footer className="flex flex-col gap-3 border-t border-neutral-200 pt-6 text-sm text-neutral-500 dark:border-neutral-800 dark:text-neutral-500 sm:flex-row sm:items-center sm:justify-between">
+    <footer className="text-sm text-neutral-500 dark:text-neutral-500">
       <p>© {new Date().getFullYear()} Srikar Chittemsetty</p>
-      <ul className="flex items-center gap-4">
-        {navLinks.map((link) => (
-          <li key={link.href}>
-            <Link href={link.href} className={textLinkClassName}>
-              {link.label}
-            </Link>
-          </li>
-        ))}
-        {socialLinks.map((link) => (
-          <li key={link.label}>
-            <a
-              href={link.href}
-              target={link.href.startsWith("http") ? "_blank" : undefined}
-              rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
-              className={textLinkClassName}
-            >
-              {link.label}
-            </a>
-          </li>
-        ))}
-      </ul>
     </footer>
   );
 }

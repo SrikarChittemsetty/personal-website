@@ -16,18 +16,18 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Srikar Chittemsetty",
   description:
-    "Software engineer at ForkLaunch and computer science and philosophy student at the University of Chicago. Work history, projects, merged open-source contributions, and a log of what I've been reading and watching.",
+    "CS and philosophy at UChicago. I build infrastructure.",
   openGraph: {
     title: "Srikar Chittemsetty",
     description:
-      "Software engineer at ForkLaunch and computer science and philosophy student at the University of Chicago. Work history, projects, merged open-source contributions, and a log of what I've been reading and watching.",
+      "CS and philosophy at UChicago. I build infrastructure.",
     type: "website",
   },
   twitter: {
     card: "summary",
     title: "Srikar Chittemsetty",
     description:
-      "Software engineer at ForkLaunch and computer science and philosophy student at the University of Chicago. Work history, projects, merged open-source contributions, and a log of what I've been reading and watching.",
+      "CS and philosophy at UChicago. I build infrastructure.",
   },
 };
 
