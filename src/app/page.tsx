@@ -13,7 +13,7 @@ const mergedOpenSourceContributions = openSourceContributions.filter((c) => c.st
 
 const navLinks = [
   { label: "Projects", href: "/projects", live: SECTIONS_LIVE.projects },
-  { label: "Shelf", href: "/shelf", live: SECTIONS_LIVE.shelf },
+  { label: "Reading", href: "/shelf", live: SECTIONS_LIVE.shelf },
   { label: "Mind Map", href: "/house", live: SECTIONS_LIVE.house },
 ].filter((link) => link.live);
 

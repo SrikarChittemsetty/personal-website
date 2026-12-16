@@ -8,8 +8,8 @@
  */
 export const SECTIONS_LIVE = {
   projects: true,
-  /** Curated favorites at `/shelf`. Off to keep the site to work and updates. */
-  shelf: false,
+  /** Reading list at `/shelf`. */
+  shelf: true,
   /** The interactive house map at `/house`. Off until its rooms have real content. */
   house: false,
 } as const;
