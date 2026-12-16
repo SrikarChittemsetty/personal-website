@@ -57,7 +57,7 @@ export const projects: Project[] = [
     href: "https://github.com/SrikarChittemsetty/peras",
     year: "2026",
     image: "/projects/peras.svg",
-    tags: ["Go", "gRPC", "OpenTelemetry", "Kubernetes", "Observability"],
+    tags: ["Go", "OpenTelemetry", "Kubernetes", "Observability"],
     featured: true,
   },
 ];
