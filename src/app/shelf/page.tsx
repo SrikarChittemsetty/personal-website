@@ -1,4 +1,4 @@
-import { SubpageTitleRow, subpageHeaderTaglineClassName } from "@/components/subpage-title-row";
+import { SubpageTitleRow } from "@/components/subpage-title-row";
 import { readingList } from "@/data/reading";
 
 export default function ShelfPage() {
@@ -7,9 +7,6 @@ export default function ShelfPage() {
       <main className="mx-auto flex w-full max-w-[800px] flex-col gap-10 px-6 py-12 sm:py-16">
         <header className="space-y-4 border-b border-neutral-200 pb-8 dark:border-neutral-800">
           <SubpageTitleRow>Reading</SubpageTitleRow>
-          <p className={subpageHeaderTaglineClassName}>
-            Books I've read, with my unfiltered thoughts. No reviews, no ratings, just what stuck.
-          </p>
         </header>
 
         <section className="space-y-8">
